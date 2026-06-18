@@ -3,92 +3,146 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>哈嚕的足球資訊站｜每週賽程・數據・趨勢整理</title>
-  <meta name="description" content="HLC 每週整理五大聯賽公開賽程、球隊近況、台灣時間足球轉播與數據趨勢。內容僅供參考，不提供投注建議，免費瀏覽更新。">
-  <meta name="theme-color" content="#012B99">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Haluuuu520｜足球資訊整理</title>
+  <meta name="description" content="Haluuuu520 足球資訊整理，每週更新公開賽程、球隊近況與數據整理。內容僅供資訊分享與閱讀參考。">
+  <meta name="theme-color" content="#0038cc">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="assets/style.css">
-  <meta property="og:title" content="哈嚕的足球資訊站｜每週賽程・數據・趨勢整理">
-  <meta property="og:description" content="HLC 每週整理五大聯賽公開賽程、球隊近況、台灣時間足球轉播與數據趨勢。內容僅供參考，不提供投注建議，免費瀏覽更新。">
+  <meta property="og:title" content="Haluuuu520｜足球資訊整理">
+  <meta property="og:description" content="每週更新足球焦點內容，公開資料整理、球隊近況與觀賽話題。">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://halu9263.github.io/">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="assets/02.png">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="回到首頁">
-      <img src="assets/logo.svg" alt="Haluuuu520 Logo" class="brand-logo">
-      <span class="brand-text">Haluuuu520</span>
-    </a>
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/logo.png" alt="">
+  </div>
 
-    <nav class="social-nav" aria-label="社群連結">
+  <header class="site-header" id="top">
+    <div class="logo-wrap">
+      <a href="#top" aria-label="回到首頁">
+        <img src="assets/logo.png" alt="Haluuuu520" class="site-logo">
+      </a>
+    </div>
+
+    <button class="menu-button" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="top-nav" aria-label="主要連結">
+      <a href="https://www.instagram.com/haluuuu520" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://www.threads.com/@haluuuu520" target="_blank" rel="noopener noreferrer">threads</a>
+      <a href="https://www.youtube.com/channel/UCNd3dOccSFCn63hzo8t3r-Q" target="_blank" rel="noopener noreferrer">youtube</a>
+      <a href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">line</a>
+    </nav>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="手機選單">
+      <a href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">LINE</a>
       <a href="https://www.instagram.com/haluuuu520" target="_blank" rel="noopener noreferrer">Instagram</a>
       <a href="https://www.threads.com/@haluuuu520" target="_blank" rel="noopener noreferrer">Threads</a>
       <a href="https://www.youtube.com/channel/UCNd3dOccSFCn63hzo8t3r-Q" target="_blank" rel="noopener noreferrer">YouTube</a>
-      <a class="nav-cta" href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">LINE</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-visual" aria-hidden="true">
-        <div class="field-lines"></div>
-        <div class="ball">⚽</div>
-        <div class="glow glow-one"></div>
-        <div class="glow glow-two"></div>
+  <main>
+    <section class="hero-image" aria-label="足球資訊整理主視覺">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/03.jpg">
+        <img src="assets/02.png" alt="足球資訊整理，本週焦點賽程、球隊近況、數據整理">
+      </picture>
+    </section>
+
+    <section class="intro-section" aria-labelledby="main-title">
+      <h1 id="main-title">足球資訊整理｜每周更新</h1>
+      <div class="intro-links" aria-label="內容分類">
+        <a href="#open">公開數據彙整</a>
+        <a href="#weekly">每週足球賽程整理</a>
+        <a href="#free">免費瀏覽</a>
       </div>
+      <a class="outline-cta" href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">
+        <span class="cta-block" aria-hidden="true"></span>
+        <span>查 看 完 整 足 球 資 訊 整 理</span>
+      </a>
+    </section>
 
-      <div class="hero-content">
-        <p class="eyebrow">公開數據彙整・每週足球賽程整理・免費瀏覽</p>
-        <h1 id="hero-title">足球資訊整理<br><span>每週更新</span></h1>
-        <p class="hero-copy">HLC 每週整理五大聯賽公開賽程、球隊近況、台灣時間足球轉播與數據趨勢，讓你更輕鬆掌握焦點賽事。</p>
-        <div class="hero-actions">
-          <a class="primary-button" href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">查看完整足球資訊整理</a>
-          <a class="secondary-button" href="#weekly">看本週重點</a>
-        </div>
+    <section class="video-section" aria-label="影片與社群內容">
+      <button class="carousel-arrow left" aria-label="上一則"></button>
+      <div class="play-icon" aria-hidden="true"></div>
+      <p class="video-handle">@Haluuuu520</p>
+      <article class="video-card" aria-label="社群影片預覽">
+        <p class="video-small">哈嚕醬醬醬🌷</p>
+        <h2>世足開場｜世界足球話題</h2>
+        <strong>焦點內容</strong>
+        <p>公開賽事資訊・觀賽話題・每週整理</p>
+        <span class="big-play" aria-hidden="true"></span>
+      </article>
+      <div class="dots" aria-hidden="true"><span></span><span></span></div>
+      <button class="carousel-arrow right" aria-label="下一則"></button>
+    </section>
+
+    <section class="content-split" id="open" aria-label="公開內容">
+      <div class="split-copy">
+        <h2>公開內容<br>數據都整理給你</h2>
+        <a href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">聯絡 哈嚕醬</a>
       </div>
+      <figure class="split-image">
+        <img src="assets/01.png" alt="高手看的是局勢，贏在策略">
+      </figure>
     </section>
 
-    <section class="intro" aria-label="公開內容介紹">
-      <p class="handle">@Haluuuu520</p>
-      <h2>公開內容<br>數據都整理給你</h2>
-      <p>用乾淨、清楚、容易閱讀的方式整理足球資訊。不做複雜話術，只把公開資料、賽程與趨勢整理成你可以快速瀏覽的內容。</p>
-    </section>
-
-    <section class="cards" id="weekly" aria-label="網站特色">
-      <article class="card">
-        <span class="card-line"></span>
-        <h3>每週固定更新</h3>
-        <p>固定整理近期焦點賽事、球隊狀態與台灣時間，讓你不用到處查資料。</p>
-      </article>
-      <article class="card">
-        <span class="card-line"></span>
-        <h3>公開資訊來源</h3>
-        <p>以公開賽程、球隊近況與資料趨勢為主，內容清楚透明、方便閱讀。</p>
-      </article>
-      <article class="card">
-        <span class="card-line"></span>
-        <h3>免費瀏覽閱讀</h3>
-        <p>重點資訊免費公開，想看完整整理可以透過 LINE 聯絡哈嚕醬。</p>
-      </article>
-    </section>
-
-    <section class="contact" aria-labelledby="contact-title">
-      <div>
-        <p class="eyebrow">聯絡哈嚕醬</p>
-        <h2 id="contact-title">想看完整足球資訊整理？</h2>
-        <p>點擊下方按鈕加入 LINE，查看更新內容與完整整理。</p>
+    <section class="feature-band" id="weekly" aria-label="網站特色">
+      <div class="feature-item">
+        <span></span>
+        <h3>每 週 固 定 更 新</h3>
       </div>
-      <a class="primary-button" href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">聯絡 哈嚕醬</a>
-    </section>
-
-    <section class="notice" aria-label="內容聲明">
-      <p>內容僅供資訊整理與閱讀參考，不提供投注建議。請以官方賽事公告與實際公開資訊為準。</p>
+      <div class="feature-item">
+        <span></span>
+        <h3>公 開 資 訊 來 源</h3>
+      </div>
+      <div class="feature-item" id="free">
+        <span></span>
+        <h3>免 費 瀏 覽 閱 讀</h3>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <p>Haluuuu520</p>
   </footer>
+
+  <nav class="bottom-social" aria-label="底部社群連結">
+    <a href="https://line.me/ti/p/Bgrc4JA8qF" target="_blank" rel="noopener noreferrer">
+      <span class="icon line-icon">LINE</span>
+      <b>LINE</b>
+    </a>
+    <a href="https://www.instagram.com/haluuuu520" target="_blank" rel="noopener noreferrer">
+      <span class="icon instagram-icon"></span>
+      <b>Instagram</b>
+    </a>
+    <a href="https://www.youtube.com/channel/UCNd3dOccSFCn63hzo8t3r-Q" target="_blank" rel="noopener noreferrer">
+      <span class="icon youtube-icon"></span>
+      <b>YouTube</b>
+    </a>
+  </nav>
+
+  <script>
+    const loader = document.getElementById('loader');
+    window.addEventListener('load', () => {
+      setTimeout(() => loader.classList.add('is-hidden'), 520);
+    });
+
+    const btn = document.querySelector('.menu-button');
+    const menu = document.querySelector('.mobile-menu');
+    btn.addEventListener('click', () => {
+      const open = document.body.classList.toggle('menu-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.body.classList.remove('menu-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
 </body>
 </html>
